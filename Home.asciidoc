@@ -1,0 +1,2 @@
+The task uses test data. 
+We want to analyze " Food delivery service" and its metrics.
