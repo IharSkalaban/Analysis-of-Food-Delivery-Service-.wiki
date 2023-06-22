@@ -17,13 +17,13 @@ Task:
 
 For each day presented in the user_actions and courier_actions tables, calculate the following indicators:
 
-1. The number of new users and the number of new couriers.
-2. The total number of users, couriers for the current day.
+1. **The number of new users and the number of new couriers**.
+2. **The total number of users, couriers for the current day**.
 
 _Comparing absolute values is not very convenient. Let's calculate the dynamics of indicators in relative values._
 
-3. Increase in the number of new users, new couriers.
-4. Increase  of the total number of users, total number of couriers.
+3. **Increase in the number of new users, new couriers**.
+4. **Increase  of the total number of users, total number of couriers**.
 
 
 [1] [New Users and Couriers](http://redash.public.karpov.courses/embed/query/21240/visualization/32378?api_key=kwweD6rAYkwh215CzXgdZF8wmmjgW6Lus0Q0WgKK&)
@@ -37,4 +37,25 @@ _Comparing absolute values is not very convenient. Let's calculate the dynamics 
 
 The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/New%20Users%20and%20Couriers.txt)
 
+***
+### Case Study 2
 
+Now, I suggest to look at our audience from a slightly different angle - let's count not just all users, but precisely the part that makes and pays for orders in our service. At the same time let's find out what share of paying users make up of their total number.
+
+Task:
+
+For each day presented in the user_actions and courier_actions tables, calculate the following indicators:
+
+1. **Number of paying users and active couriers**.
+2. **The share of paying users, the share of active couriers in the total number of users for the current day**.
+
+_Comments:_ 
+
+We will consider those users who have placed at least one order on a given day, which was not cancelled later.
+
+Couriers will be considered active if on a given day they took at least one order, which was delivered (probably, the next day), or delivered any order.
+
+The total number of users/couriers for the current day is still the result of adding up the number of new users/couriers for the current day with the values of the similar indicator of all previous days. We counted this figure in the previous steps.
+
+[1] [Paying Users and Active Couriers](http://redash.public.karpov.courses/embed/query/21276/visualization/32447?api_key=oQf3wceBc2nn3fgZOmN0WTRGkjFVo7X9YbgQutt3&)
+[2] [Paying Users and Active Couriers Share, %](http://redash.public.karpov.courses/embed/query/21276/visualization/32448?api_key=oQf3wceBc2nn3fgZOmN0WTRGkjFVo7X9YbgQutt3&)
