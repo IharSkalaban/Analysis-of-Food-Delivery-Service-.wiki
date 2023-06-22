@@ -18,7 +18,7 @@ Task:
 For each day presented in the user_actions and courier_actions tables, calculate the following indicators:
 
 1. The number of new users and the number of new couriers.
-2. The total number of users for the current day and the total number of couriers for the current day.
+2. The total number of users, couriers for the current day.
 
 _Comparing absolute values is not very convenient. Let's calculate the dynamics of indicators in relative values._
 
