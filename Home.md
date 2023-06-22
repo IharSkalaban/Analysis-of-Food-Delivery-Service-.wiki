@@ -98,7 +98,7 @@ For each day presented in the user_actions table, calculate the following indica
 
 [4-5] [Orders, First Orders and Orders from New Users Share, %](http://redash.public.karpov.courses/embed/query/21414/visualization/32726?api_key=gs5p2BHsO6S6NuReBUrAKFaKGmujfnPMzm1EXtZQ&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/Orders%2C%20First%20Orders%20and%20Orders%20from%20New%20Users.txt)
 
 ***
 Case Study 5
@@ -109,12 +109,12 @@ Task:
 
 Based on the data in the user_actions, courier_actions, and orders tables, count the following for each day:
 
-1. **The number of paying users per active courie**r.
+1. **The number of paying users per active courier**.
 2. **The number of orders per active courier**.
 
 [1-2] [Users and Orders per Couriers](http://redash.public.karpov.courses/embed/query/21455/visualization/32738?api_key=k1LbKkvn2dPGnlGgkxhW8KCgWpEuCS0nd0YNio8o&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/Users%20and%20Orders%20per%20Couriers.txt)
 
 ***
 Case Study 6
@@ -127,7 +127,7 @@ Based on the data in the courier_actions table for each day, calculate how many 
 
 [Average Delivery Time](http://redash.public.karpov.courses/embed/query/21462/visualization/32749?api_key=zLdKuiIyUNRvDSGUxIl5e42lHc5TF0xksCRSbv3X&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/Average%20Delivery%20Time.txt)
 
 ***
 Case Study 7
@@ -144,5 +144,5 @@ Based on the data in the table orders for each hour in a day, calculate the foll
 
 [1-3] [Orders by Hours](http://redash.public.karpov.courses/embed/query/21534/visualization/32843?api_key=gI5QW7bRyCFYx7TqY1RgMsn4YXUgFXJJQ9on63ue&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/Order%20by%20Hours.txt)
 
