@@ -58,4 +58,91 @@ Couriers will be considered active if on a given day they took at least one orde
 The total number of users/couriers for the current day is still the result of adding up the number of new users/couriers for the current day with the values of the similar indicator of all previous days. We counted this figure in the previous steps.
 
 [1] [Paying Users and Active Couriers](http://redash.public.karpov.courses/embed/query/21276/visualization/32447?api_key=oQf3wceBc2nn3fgZOmN0WTRGkjFVo7X9YbgQutt3&)
+
 [2] [Paying Users and Active Couriers Share, %](http://redash.public.karpov.courses/embed/query/21276/visualization/32448?api_key=oQf3wceBc2nn3fgZOmN0WTRGkjFVo7X9YbgQutt3&)
+
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/Paying%20Users%20and%20Active%20Couriers.txt)
+
+***
+### Case Study 3
+
+Let's take a deeper look at paying users, dig a little deeper, and find out how many paying users make more than one order a day. In the end, it's important for us to understand how most of our users behave-they go into the app to place just one order, or our service is so good that they are willing to use it several times a day.
+
+Task:
+
+For each day presented in the user_actions table, calculate the following metrics:
+
+1. **The share of users who placed just one order that day in the total number of paying users**.
+2. **The share of users who placed multiple orders that day in the total number of paying users**.
+
+[1-2] [Single Order Users and Several Order Users Share, %](http://redash.public.karpov.courses/embed/query/21382/visualization/32604?api_key=LIvB03lm4f6BiZgPMF2piGeUPr6LSuTEpC9jnKmB&)
+
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/Single%20Order%20Users%20and%20Several%20Order%20Users%20Share%2C%20%25.txt)
+
+***
+### Case Study 4
+
+Let's continue to explore our service and calculate a few metrics related to orders.
+
+Task:
+
+For each day presented in the user_actions table, calculate the following indicators:
+
+1. **Total number of orders**.
+2. **The number of first orders (orders placed by users for the first time)**.
+3. **The number of new user orders (orders placed by users on the same day they first used the service)**.
+4. **Share of first orders in total number of orders**.
+5. **The share of new users' orders in the total number of orders**.
+
+[1-3] [Orders, First Orders and Orders from New Users](http://redash.public.karpov.courses/embed/query/21414/visualization/32725?api_key=gs5p2BHsO6S6NuReBUrAKFaKGmujfnPMzm1EXtZQ&)
+
+[4-5] [Orders, First Orders and Orders from New Users Share, %](http://redash.public.karpov.courses/embed/query/21414/visualization/32726?api_key=gs5p2BHsO6S6NuReBUrAKFaKGmujfnPMzm1EXtZQ&)
+
+The solution can be found in this
+
+***
+Case Study 5
+
+Now let's try to roughly estimate the load on our couriers and find out how many orders and users on average account for each of them.
+
+Task:
+
+Based on the data in the user_actions, courier_actions, and orders tables, count the following for each day:
+
+1. **The number of paying users per active courie**r.
+2. **The number of orders per active courier**.
+
+[1-2] [Users and Orders per Couriers](http://redash.public.karpov.courses/embed/query/21455/visualization/32738?api_key=k1LbKkvn2dPGnlGgkxhW8KCgWpEuCS0nd0YNio8o&)
+
+The solution can be found in this
+
+***
+Case Study 6
+
+Let's calculate another useful indicator characterizing the quality of couriers.
+
+Task:
+
+Based on the data in the courier_actions table for each day, calculate how many minutes, on average, it took couriers to deliver their orders.
+
+[Average Delivery Time](http://redash.public.karpov.courses/embed/query/21462/visualization/32749?api_key=zLdKuiIyUNRvDSGUxIl5e42lHc5TF0xksCRSbv3X&)
+
+The solution can be found in this
+
+***
+Case Study 7
+
+And finally, let's estimate the hourly load on our service, find out during which hours users place the most orders, and at the same time analyze how the share of cancellations changes depending on the time of order placement.
+
+Task:
+
+Based on the data in the table orders for each hour in a day, calculate the following indicators:
+
+1. **The number of successful (delivered) orders**.
+2. **The number of cancelled orders**.
+3. **The share of cancelled orders in the total number of orders (cancel rate)**.
+
+[1-3] [Orders by Hours](http://redash.public.karpov.courses/embed/query/21534/visualization/32843?api_key=gI5QW7bRyCFYx7TqY1RgMsn4YXUgFXJJQ9on63ue&)
+
+The solution can be found in this
+
