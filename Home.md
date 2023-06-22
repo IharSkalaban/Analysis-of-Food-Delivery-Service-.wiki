@@ -17,13 +17,24 @@ Task:
 
 For each day presented in the user_actions and courier_actions tables, calculate the following indicators:
 
-1. The number of new users.
-2. The number of new couriers.
-3. The total number of users for the current day.
-4. The total number of couriers for the current day.
+1. The number of new users and the number of new couriers.
+2. The total number of users for the current day and the total number of couriers for the current day.
 
-[New Users and Couriers](http://redash.public.karpov.courses/embed/query/21240/visualization/32378?api_key=kwweD6rAYkwh215CzXgdZF8wmmjgW6Lus0Q0WgKK&)
+_Comparing absolute values is not very convenient. Let's calculate the dynamics of indicators in relative values._
+
+3. Increase in the number of new users, new couriers.
+4. Increase  of the total number of users, total number of couriers.
 
 
+[1] [New Users and Couriers](http://redash.public.karpov.courses/embed/query/21240/visualization/32378?api_key=kwweD6rAYkwh215CzXgdZF8wmmjgW6Lus0Q0WgKK&)
+
+[2] [Total Users and Couriers Growth](http://redash.public.karpov.courses/embed/query/21240/visualization/32379?api_key=kwweD6rAYkwh215CzXgdZF8wmmjgW6Lus0Q0WgKK&)
+
+[3] [New Users and Couriers Change by Date, %](http://redash.public.karpov.courses/embed/query/21240/visualization/32391?api_key=kwweD6rAYkwh215CzXgdZF8wmmjgW6Lus0Q0WgKK&)
+
+[4] [Total Users and Couriesr Crowth by Date, %](http://redash.public.karpov.courses/embed/query/21240/visualization/32392?api_key=kwweD6rAYkwh215CzXgdZF8wmmjgW6Lus0Q0WgKK&)
+
+
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-/blob/main/New%20Users%20and%20Couriers.txt)
 
 
